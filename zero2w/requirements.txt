@@ -1,0 +1,9 @@
+# requirements.txt – Pico Control Panel (Raspberry Pi Zero 2W)
+#
+# Install with:
+#   pip3 install -r requirements.txt
+#
+# tkinter is NOT pip-installable – install it via apt:
+#   sudo apt install python3-tk
+
+pyserial>=3.5
